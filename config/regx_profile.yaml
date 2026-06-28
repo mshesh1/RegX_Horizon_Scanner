@@ -1,0 +1,63 @@
+# ─────────────────────────────────────────────────────────────────
+# RegX Company Profile
+# Used by RegX Relevance Agent to decide if a regulation matters to us
+# ─────────────────────────────────────────────────────────────────
+
+company_name: RegX
+industry: Financial Services
+
+description: >
+  RegX is a global financial services company providing banking,
+  asset management, risk advisory, and trading services across
+  multiple regulated jurisdictions.
+
+# Domains RegX operates in — used for relevance matching
+domains:
+  - financial services
+  - banking
+  - asset management
+  - risk management
+  - compliance
+  - trading
+  - securities
+  - derivatives
+  - fund management
+  - investment advisory
+
+# Jurisdictions RegX is active in
+jurisdictions:
+  - EU
+  - UK
+  - US
+  - APAC
+  - MAS       # Monetary Authority of Singapore
+
+# Regulatory bodies that publish rules relevant to RegX
+regulatory_bodies:
+  - SEC       # US Securities and Exchange Commission
+  - FCA       # UK Financial Conduct Authority
+  - ESMA      # European Securities and Markets Authority
+  - MAS       # Monetary Authority of Singapore
+  - FINRA     # US Financial Industry Regulatory Authority
+  - EBA       # European Banking Authority
+  - PRA       # Prudential Regulation Authority (UK)
+  - CFTC      # Commodity Futures Trading Commission
+
+# Keywords that indicate a regulation is likely relevant to RegX
+relevance_keywords:
+  - financial institution
+  - bank
+  - asset manager
+  - securities firm
+  - broker dealer
+  - investment firm
+  - fund manager
+  - derivatives
+  - capital requirements
+  - risk management
+  - AML
+  - KYC
+  - reporting obligation
+  - compliance
+  - market conduct
+  - systemic risk

@@ -1,0 +1,25 @@
+# Virtual environment
+myenv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data / outputs
+data/inbox/
+data/processed/
+data/scratch/
+db/
+notebooks/.chroma/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

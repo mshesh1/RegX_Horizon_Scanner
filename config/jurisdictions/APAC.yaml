@@ -1,0 +1,46 @@
+# APAC Jurisdiction Regulatory Framework
+# ========================================
+# Used by Jurisdiction Agent to match regulations to APAC jurisdiction
+# Primary reference: Singapore (MAS), but covers broader Asia-Pacific region
+
+jurisdiction_id: APAC
+jurisdiction_name: Asia-Pacific Region
+
+description: |
+  The Asia-Pacific regulatory framework, with primary regulatory reference
+  points being Singapore (MAS), Hong Kong (SFC), Australia (ASIC), and Japan (FSA).
+  Coordinated through regional bodies like ASEAN and IOSCO.
+
+regulatory_bodies:
+  - MAS                     # Monetary Authority of Singapore
+  - SFC                     # Securities and Futures Commission (Hong Kong)
+  - ASIC                    # Australian Securities and Investments Commission
+  - FSA                     # Financial Services Agency (Japan)
+  - BSP                     # Bangko Sentral ng Pilipinas (Philippines)
+  - BNM                     # Bank Negara Malaysia
+  - ADB                     # Asian Development Bank
+  - IOSCO AP                # IOSCO Asia-Pacific Regional Committee
+
+key_regulations:
+  - Singapore Securities & Futures Act
+  - Hong Kong SFO (Securities and Futures Ordinance)
+  - Australia Corporations Act
+  - Japan FIEA (Financial Instruments and Exchange Act)
+  - Singapore Notice 757     # Risk Management Notice
+  - ASEAN Financial Integration
+  - Regional ESG Standards   # ASEAN Taxonomy, etc.
+  - Cross-border regulations # Coordination framework
+
+keywords:
+  - Asia-Pacific
+  - Singapore
+  - Hong Kong
+  - Australia
+  - Japan
+  - MAS regulated
+  - ASIC
+  - SFC
+  - Regional financial center
+  - ASEAN
+  - RCEP
+  - Cross-border activities

@@ -1,0 +1,40 @@
+# UK Jurisdiction Regulatory Framework
+# ======================================
+# Used by Jurisdiction Agent to match regulations to UK jurisdiction
+
+jurisdiction_id: UK
+jurisdiction_name: United Kingdom
+
+description: |
+  The United Kingdom regulatory framework covering England, Scotland,
+  Wales, and Northern Ireland. Post-Brexit, the UK operates its own
+  regulatory regime independent of EU rules.
+
+regulatory_bodies:
+  - FCA                     # Financial Conduct Authority
+  - PRA                     # Prudential Regulation Authority
+  - HM Treasury             # Her Majesty's Treasury
+  - Bank of England         # Central Bank
+  - ICO                     # Information Commissioner's Office
+  - The Pensions Regulator  # TPR
+
+key_regulations:
+  - FSMA                    # Financial Services and Markets Act 2000
+  - UK GDPR                 # UK General Data Protection Regulation (post-Brexit)
+  - TCFD Rules              # Task Force on Climate-related Financial Disclosures
+  - Senior Managers Regime  # SMR - individual accountability
+  - Money Laundering Regulations  # MLR 2017 (as amended)
+  - Data Protection Act     # DPA 2018
+  - UK Listing Rules        # Listing, Prospectus, Disclosure GTRs
+
+keywords:
+  - United Kingdom
+  - UK financial services
+  - FCA
+  - PRA
+  - Bank of England
+  - London
+  - FSA
+  - City of London
+  - UK Prudential
+  - UK GDPR compliance

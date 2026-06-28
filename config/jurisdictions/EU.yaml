@@ -1,0 +1,41 @@
+# EU Jurisdiction Regulatory Framework
+# ===========================================
+# Used by Jurisdiction Agent to match regulations to EU jurisdiction
+
+jurisdiction_id: EU
+jurisdiction_name: European Union
+
+description: |
+  The European Union regulatory framework covering all 27 member states
+  plus the European Economic Area (EEA) nations.
+
+regulatory_bodies:
+  - ESMA                    # European Securities and Markets Authority
+  - EBA                     # European Banking Authority
+  - EIOPA                   # European Insurance and Occupational Pensions Authority
+  - ECB                     # European Central Bank
+  - EC                      # European Commission
+  - EFTA                    # European Free Trade Association
+
+key_regulations:
+  - MiFID II                # Markets in Financial Instruments Directive
+  - GDPR                    # General Data Protection Regulation
+  - CSRD                    # Corporate Sustainability Reporting Directive
+  - SFDR                    # Sustainable Finance Disclosure Regulation
+  - CRR/CRD                 # Capital Requirements Regulation/Directive
+  - BRRD                    # Bank Recovery and Resolution Directive
+  - AML Directive           # Anti-Money Laundering Directives
+  - PSD2                    # Payment Services Directive 2
+
+keywords:
+  - European Union
+  - EU member state
+  - EEA
+  - ESMA
+  - EBA
+  - ECB
+  - Brussels
+  - Directive
+  - GDPR compliance
+  - MiFID
+  - Solvency II

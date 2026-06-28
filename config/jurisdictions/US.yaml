@@ -1,0 +1,43 @@
+# US Jurisdiction Regulatory Framework
+# ======================================
+# Used by Jurisdiction Agent to match regulations to US jurisdiction
+
+jurisdiction_id: US
+jurisdiction_name: United States
+
+description: |
+  The United States regulatory framework covering federal regulation
+  by the SEC, CFTC, OCC, Federal Reserve, and state-level regulators.
+  Dual federal-state regulatory system.
+
+regulatory_bodies:
+  - SEC                     # Securities and Exchange Commission
+  - CFTC                    # Commodity Futures Trading Commission
+  - OCC                     # Office of the Comptroller of the Currency
+  - FRB                     # Federal Reserve Board
+  - FDIC                    # Federal Deposit Insurance Corporation
+  - FINRA                   # Financial Industry Regulatory Authority
+  - FinCEN                  # Financial Crimes Enforcement Network
+  - FTC                     # Federal Trade Commission
+
+key_regulations:
+  - Dodd-Frank Act          # Post-2008 financial reform
+  - Securities Act of 1933  # Primary securities offering regulation
+  - Securities Exchange Act # SEC and markets regulation
+  - Investment Advisers Act # IA Act of 1940
+  - Bank Secrecy Act        # BSA - anti-money laundering
+  - Gramm-Leach-Bliley Act  # GLBA - financial privacy
+  - Sarbanes-Oxley (SOX)    # Corporate governance (public companies)
+  - FINRA Rules             # FINRA member broker-dealer conduct
+
+keywords:
+  - United States
+  - SEC regulated
+  - FINRA member
+  - US financial services
+  - NYSE/NASDAQ
+  - Washington D.C.
+  - Dodd-Frank
+  - SOX compliance
+  - AML/BSA
+  - Form 10-K

@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────────────────────────
+# RegX Regulatory Horizon Scanner — Dependencies
+# ─────────────────────────────────────────────────────────────────
+
+# LLM + LangChain
+langchain
+langchain-anthropic
+langchain-community
+langchain-chroma
+langsmith
+
+# Vector DB
+chromadb
+
+# Document parsing & chunking
+docling
+pypdf
+python-docx
+pymupdf
+reportlab
+
+# Folder watching
+watchdog
+
+# Telegram bot
+python-telegram-bot
+
+# MCP (Model Context Protocol)
+mcp
+
+# Utilities
+python-dotenv
+pydantic
+pyyaml
+httpx
+jinja2
+
+# DB
+aiosqlite
